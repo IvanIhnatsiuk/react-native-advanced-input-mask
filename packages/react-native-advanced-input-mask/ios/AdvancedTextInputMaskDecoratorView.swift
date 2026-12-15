@@ -12,6 +12,9 @@ import UIKit
   func onAdvancedMaskTextChange(eventData: NSDictionary)
 }
 
+// @usableFromInline keeps the class symbol visible to the Objective-C++ code,
+// which is a separate target when the library is built as a Swift package.
+@usableFromInline
 @objc(AdvancedTextInputViewDecoratorView)
 class AdvancedTextInputMaskDecoratorView: UIView {
   // MARK: - Public Properties
